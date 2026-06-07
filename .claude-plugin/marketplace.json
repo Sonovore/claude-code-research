@@ -1,0 +1,19 @@
+{
+  "name": "claude-code-research",
+  "owner": {
+    "name": "Sonovore"
+  },
+  "metadata": {
+    "description": "Tiered research agents for Claude Code — a dispatcher that picks the right research mode (find/survey/deep/wide/xdeep/xwide) and spawns a focused agent at the matching model tier.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cc-research",
+      "source": "./plugins/cc-research",
+      "description": "Tiered research agents — find, survey, deep, wide, xdeep, xwide. A skill dispatches the right mode and spawns a focused agent (haiku → sonnet → opus by complexity).",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
